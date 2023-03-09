@@ -3,7 +3,7 @@
 The first checks are behind us, today Discord officially confirmed our game and now everyone will know what you're playing!
 ![](https://telegra.ph/file/8829bfa49ba083eff5deb.png)
 
-# We are joined to Microsoft Developers Programm!
+# We are joined to Microsoft Developers Program!
 
 Great day for us, Microsoft has approved our application for the developer program
 
