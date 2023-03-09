@@ -1,0 +1,7 @@
+# **Impulse Flow**
+
+Welcome to the game world of Impulse Flow, where you can earn money by playing and growing with the world!
+Impulse Flow is a free P2E online game based on blockchain technology. Everyone can find something to do. You can put together a team and participate in online battles and improve your character's skills in order to earn higher levels of skill and passive income. Someone will go into collecting and get unique characters to collect or sell. Others will get a chance to create their own island and apply their creativity to the world of Impulse Flow! And some will be able to find friends to play with. Take part in the adventures of Impulse Flow's amazing characters on [PC (Windows)](https://github.com/ImpulseFlowBeta/1.0.3/releases/tag/ImpulseFlow_V1.0.3-beta.3), [MacOS](https://github.com/ImpulseFlowBeta/1.0.3/releases/tag/ImpulseFlow_V1.0.3-betaMacOS), as well as in the mobile app for iOS and Android, which will be released in the second quarter of 2023.
+
+Our team has been developing on blockchain for a long time, so we decided to monetize our efforts and created our own p2e game project - Impulse Flow
+We fully trust our fans and hope that they will trust us too, as we have put a lot of effort for you. We believe in maintaining a friendly and honest atmosphere in our community.
