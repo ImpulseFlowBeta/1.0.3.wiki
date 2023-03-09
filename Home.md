@@ -69,16 +69,30 @@ Together, players can go on epic adventures, and share experiences and knowledge
 # Team 
 ![](https://github.com/ImpulseFlowBeta/1.0.3/blob/main/demos/121212.jpg)
 
-* SEBASTIAN G. - FOUNDER
+* **SEBASTIAN G. - FOUNDER**
 
-* SOFIA E. - PROJECT MANAGER
+* **SOFIA E. - PROJECT MANAGER**
 
-* MILA A. - PROMOTION & PLAN MANAGER
+* **MILA A. - PROMOTION & PLAN MANAGER**
 
-* KLO AGENCY. - ART & DEVELOPMENT
+* **KLO AGENCY. - ART & DEVELOPMENT**
 
-* CHARLES F. - TECHNICAL TASK MANAGER
+* **CHARLES F. - TECHNICAL TASK MANAGER**
 
-* HEAD MODERATOR - JOHNY H.
+* **HEAD MODERATOR - JOHNY H.**
 
 ***And the rest of the discord moderation team.
+
+# Media
+
+* [Website](https://play-impulseflow.com/)
+
+* [Twitter](https://twitter.com/lmpulse_Flow)
+
+* [Instagram](https://www.instagram.com/impulse_flow/)
+
+* [Discord](https://discord.gg/Impulse-flow)
+
+* [Whitepaper](https://impulse-flow.gitbook.io/impulse_flow-whitepaper/)
+
+* [Telegram](https://t.me/impulseflow_official)
