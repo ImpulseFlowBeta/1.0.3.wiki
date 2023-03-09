@@ -71,6 +71,8 @@ Together, players can go on epic adventures, and share experiences and knowledge
 
 * **SEBASTIAN G. - FOUNDER**
 
+* **JACK A. - CO-FOUNDER**
+
 * **SOFIA E. - PROJECT MANAGER**
 
 * **MILA A. - PROMOTION & PLAN MANAGER**
